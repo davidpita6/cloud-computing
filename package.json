@@ -1,0 +1,10 @@
+{
+  "name": "micrud",
+  "version": "1.0.0",
+  "description": "CRUD con AWS Lambda y DynamoDB",
+  "main": "index.js",
+  "dependencies": {
+    "aws-sdk": "^2.1480.0",
+    "uuid": "^13.0.0"
+  }
+}
